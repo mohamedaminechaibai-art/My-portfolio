@@ -1,0 +1,41 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        retro: {
+          dark: '#0b001a',
+          magenta: '#ff00ff',
+          cyan: '#00ffff',
+          yellow: '#ffff00',
+          purple: '#8a2be2'
+        }
+      },
+      fontFamily: {
+        orbitron: ['"Orbitron"', 'sans-serif'],
+        vt323: ['"VT323"', 'monospace'],
+        sans: ['"Orbitron"', 'sans-serif'],
+      },
+      backgroundImage: {
+        'retro-grid': `
+          linear-gradient(to right, rgba(255, 0, 255, 0.2) 1px, transparent 1px),
+          linear-gradient(to bottom, rgba(255, 0, 255, 0.2) 1px, transparent 1px)
+        `,
+        'retro-gradient': 'linear-gradient(180deg, #0b001a 0%, #2a0845 100%)',
+      },
+      backgroundSize: {
+        'grid-retro': '40px 40px',
+      },
+      boxShadow: {
+        'neon-magenta': '0 0 10px #ff00ff, 0 0 20px #ff00ff, inset 0 0 10px #ff00ff',
+        'neon-cyan': '0 0 10px #00ffff, 0 0 20px #00ffff, inset 0 0 10px #00ffff',
+        'neon-yellow': '0 0 10px #ffff00, 0 0 20px #ffff00, inset 0 0 10px #ffff00',
+      }
+    },
+  },
+  plugins: [],
+}
